@@ -16,7 +16,15 @@ const CONFIG = {
   name: "Elizabeth Alexander",
   tagline: "Providing trauma informed training, mentorship, and child advocacy grounded in lived experiences.",
 
-  // Leave "" to show no bio at all (the line disappears from the page).
+  // Big headline at the top of the page.
+  // Wrap words in *stars* to show them in the pink italic accent.
+  headline: "Training, mentorship & advocacy — grounded in *lived experience.*",
+
+  // Small label above the headline.
+  eyebrow: "Trainer · Mentor · Child Advocate",
+
+  // Leave "" to show no bio at all (the paragraph disappears from the page).
+  // The tagline above is shown as the large "My approach" statement.
   bio: "",
 
   // \n starts a new line.
@@ -29,6 +37,28 @@ const CONFIG = {
   // Email shown in the privacy note for deletion requests.
   // (This is your PUBLIC contact email — it appears on the page.)
   contactEmail: "emilyEcox98@gmail.com",
+
+  /* ─────────── 1.5 WHAT I DO (focus-area cards) ───────────
+     One card per item. "icon" can be: training, mentorship,
+     advocacy, heart, or star. Delete the whole list to hide
+     the section.                                                  */
+  focusAreas: [
+    {
+      title: "Trauma-informed training",
+      description: "Practical, compassionate training that helps teams and organizations understand the impact of trauma and respond with care.",
+      icon: "training",
+    },
+    {
+      title: "Mentorship",
+      description: "One-on-one guidance rooted in empathy and honesty — walking alongside people as they grow, heal, and find their footing.",
+      icon: "mentorship",
+    },
+    {
+      title: "Child advocacy",
+      description: "Standing up for children and families, and helping the adults around them build safer, more supportive systems.",
+      icon: "advocacy",
+    },
+  ],
 
   /* ─────────── 2. SOCIAL LINKS ───────────
      Add as many as you like, or delete lines you don't want.

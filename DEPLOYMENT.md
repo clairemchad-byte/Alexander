@@ -2,7 +2,7 @@
 
 Do these in order, on a computer. Stages 1–4 get you a **free live test site**. Stages 5–6 (domain + QR) happen **only when you're happy with everything.**
 
-**Files that go on the website:** `index.html` and `content.js` (plus `photo.jpg` when you add it).
+**Files that go on the website:** `index.html`, `privacy.html`, `content.js`, the `assets/` folder, and the images (`photo.jpg`, `signature.png`, `butterfly.png`).
 **Files that don't:** `apps-script.gs` goes into Google only; the `.md` guides are just for you (fine to keep in the repo).
 
 > ⚠️ One privacy rule: when you edit `apps-script.gs` inside Google to add your private email, **don't** also update the copy on GitHub. The GitHub copy stays with the placeholder — that way your private email never appears anywhere public.

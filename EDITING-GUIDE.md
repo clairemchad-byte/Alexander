@@ -24,7 +24,8 @@
 
 | Section | Controls |
 |---|---|
-| **1. ABOUT ME** | Your name, tagline, bio, greeting, photo, public contact email |
+| **1. ABOUT ME** | Your name, headline, small label above it, tagline (the big “My approach” statement), bio, greeting, photo, public contact email |
+| **1.5 WHAT I DO** | The three colored “focus area” cards (title, description, icon) |
 | **2. SOCIAL LINKS** | The buttons under your intro (LinkedIn, email, etc.) |
 | **3. CONTACT FORM** | The "Where did we meet?" dropdown choices; the form endpoint (set once in Phase 4) |
 | **4. EVENTS** | Everything on the Events tab |
@@ -73,6 +74,24 @@ Edit the `meetingPlaces` list — one choice per line, in quotes, with a comma.
 Edit `contactEmail`. *(Note: the email that receives form notifications is different — it lives inside Google Apps Script, set up in Phase 4, and never appears in this file.)*
 
 ---
+
+### Change the big headline
+Edit `headline`. Words wrapped in `*stars*` show in the pink italic accent:
+```js
+headline: "Training, mentorship & advocacy — grounded in *lived experience.*",
+```
+
+### Edit the "What I do" cards
+Edit the `focusAreas` list. Each card has a `title`, `description`, and `icon` (`training`, `mentorship`, `advocacy`, `heart`, or `star`).
+
+### Privacy Policy page
+`privacy.html` is a separate page written to follow the Texas Data Privacy and Security Act. Your name and contact email fill in automatically from `content.js`. If you ever start collecting new kinds of information or add a new service (analytics, a newsletter tool, etc.), the policy needs updating — and change the "Effective/Last updated" dates at the top.
+
+### The 3-second intro animation
+It plays once per visit (it won't replay when someone clicks back from the Privacy page). Its caption uses your `focusAreas` titles automatically.
+
+## Where the design lives
+`assets/site.css` (shared look), `assets/home.css` (home page), `assets/site.js` + `assets/home.js` (animations and behavior). You shouldn't need to touch these.
 
 ## One-time edits that live in index.html
 Only the **share preview text** (what shows when your link is texted to someone) is in `index.html` — the four `<meta>` lines near the top. Replace `[Your Name]` there once and forget it.

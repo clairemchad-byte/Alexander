@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Privacy Policy — Elizabeth Alexander</title>
+<meta name="description" content="How Elizabeth Alexander collects, uses, and protects your personal data, and how to exercise your rights under the Texas Data Privacy and Security Act.">
+<meta name="theme-color" content="#FBF8F1">
+<link rel="icon" type="image/png" href="butterfly.png">
+<link rel="apple-touch-icon" href="butterfly.png">
+<script>document.documentElement.classList.add('js');</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+/* ── Legal page layout ── */
+.legal-hero{position:relative; overflow:hidden; padding:clamp(130px,18vh,190px) 0 clamp(50px,7vw,90px);}
+.legal-hero .blob{position:absolute; border-radius:50%; filter:blur(70px); z-index:-1; pointer-events:none; transform:translateY(var(--py,0));}
+.legal-hero .b1{width:40vmax; height:40vmax; right:-14vmax; top:-18vmax; background:var(--pink); opacity:.7;}
+.legal-hero .b2{width:24vmax; height:24vmax; left:-8vmax; top:20%; background:var(--blue); opacity:.35;}
+.legal-hero h1{margin:18px 0 22px;}
+.legal-hero .fly{position:absolute; right:max(var(--gutter), calc((100vw - var(--wrap))/2 + var(--gutter))); top:clamp(120px,18vh,170px); width:clamp(80px,11vw,140px); rotate:12deg; translate:0 var(--py,0); opacity:.9;}
+.legal-meta{display:flex; flex-wrap:wrap; gap:10px; margin-top:28px;}
+.legal-meta span{display:inline-flex; align-items:center; gap:8px; padding:8px 15px; border-radius:999px; background:rgba(251,248,241,.8); border:var(--line); font-size:13.5px; font-weight:700;}
+.legal-meta i{width:8px; height:8px; border-radius:50%; background:var(--olive);}
+
+.glance{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-bottom:clamp(50px,7vw,90px);}
+.glance div{background:var(--cream); border-radius:var(--r-md); padding:24px;}
+.glance b{display:block; font-family:var(--font-display); font-weight:500; font-size:22px; line-height:1.2; margin:10px 0 6px;}
+.glance p{font-size:14.5px; color:var(--ink-soft);}
+.glance svg{width:28px; height:28px; stroke:var(--pink-deep); fill:none; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round;}
+@media (max-width:900px){ .glance{grid-template-columns:1fr 1fr;} }
+@media (max-width:520px){ .glance{grid-template-columns:1fr;} }
+
+.legal{display:grid; grid-template-columns:260px 1fr; gap:clamp(36px,6vw,90px); align-items:start;}
+.toc{position:sticky; top:110px; font-size:14px;}
+.toc strong{display:block; font-size:11.5px; font-weight:800; letter-spacing:.18em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:14px;}
+.toc ol{list-style:none; counter-reset:t; border-left:1px solid rgba(43,43,32,.14);}
+.toc li{counter-increment:t;}
+.toc a{display:flex; gap:10px; padding:7px 0 7px 16px; margin-left:-1px; border-left:2px solid transparent; text-decoration:none; color:var(--ink-soft); font-weight:600; line-height:1.35; transition:color .3s, border-color .3s;}
+.toc a::before{content:counter(t, decimal-leading-zero); font-variant-numeric:tabular-nums; opacity:.5; font-weight:800; font-size:12px; padding-top:1px;}
+.toc a:hover{color:var(--ink);}
+.toc a.is-active{color:var(--ink); border-left-color:var(--pink-deep);}
+@media (max-width:900px){ .legal{grid-template-columns:1fr;} .toc{position:static; background:var(--cream); border-radius:var(--r-md); padding:24px;} }
+
+.prose{max-width:72ch; counter-reset:sec;}
+.prose section{padding-bottom:clamp(36px,4vw,56px); margin-bottom:clamp(36px,4vw,56px); border-bottom:var(--line);}
+.prose section:last-child{border-bottom:0;}
+.prose h2{font-family:var(--font-display); font-weight:500; font-size:clamp(26px,2.8vw,36px); letter-spacing:-.02em; line-height:1.15; margin-bottom:18px; counter-increment:sec;}
+.prose h2::before{content:counter(sec, decimal-leading-zero); display:block; font-family:var(--font-body); font-size:12px; font-weight:800; letter-spacing:.16em; color:var(--pink-deep); margin-bottom:8px;}
+.prose h3{font-family:var(--font-display); font-weight:600; font-size:19px; margin:26px 0 8px;}
+.prose p, .prose li{color:#3d3d32; font-size:16.5px;}
+.prose p + p{margin-top:14px;}
+.prose ul{margin:12px 0 0 0; padding-left:0; list-style:none;}
+.prose ul li{position:relative; padding-left:24px; margin-top:9px;}
+.prose ul li::before{content:""; position:absolute; left:4px; top:.62em; width:7px; height:7px; border-radius:50%; background:var(--pink-deep); opacity:.75;}
+.prose a{color:var(--ink); font-weight:700; text-decoration-thickness:1px; text-underline-offset:3px;}
+.prose strong{color:var(--ink);}
+.callout{margin-top:20px; padding:22px 24px; border-radius:var(--r-md); background:var(--cream); border-left:4px solid var(--pink-deep);}
+.callout p{font-size:15.5px;}
+.notice{font-weight:800; letter-spacing:.02em;}
+.table-wrap{overflow-x:auto; margin-top:18px; border-radius:var(--r-md); border:var(--line);}
+table{width:100%; border-collapse:collapse; font-size:15px; min-width:560px;}
+th, td{text-align:left; padding:14px 18px; vertical-align:top; border-bottom:var(--line);}
+th{background:var(--cream); font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase;}
+tr:last-child td{border-bottom:0;}
+td:first-child{font-weight:700;}
+.steps{counter-reset:st; list-style:none; margin-top:16px; display:grid; gap:12px;}
+.steps li{counter-increment:st; position:relative; padding:18px 20px 18px 64px; background:var(--paper); border:var(--line); border-radius:var(--r-sm);}
+.steps li::before{content:counter(st); position:absolute; left:18px; top:16px; width:30px; height:30px; border-radius:50%; background:var(--ink); color:var(--cream); display:grid; place-items:center; font-weight:800; font-size:14px;}
+.back{margin-top:10px;}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="Back to home">
+    <img src="butterfly.png" alt=""><span data-cfg="name">Elizabeth Alexander</span>
+  </a>
+  <nav aria-label="Site">
+    <ul class="nav__links">
+      <li><a href="index.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"/></svg>Home</a></li>
+      <li><a href="index.html#connect">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>Connect</a></li>
+      <li><a href="index.html#events">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Events</a></li>
+      <li><a href="#top" class="is-active" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.4 8 9 4.6-.6 8-4.5 8-9V6Z"/></svg>Privacy</a></li>
+    </ul>
+  </nav>
+  <a class="btn nav__cta" href="index.html">Back home <span class="arr">→</span></a>
+</header>
+
+<main id="main">
+  <header class="legal-hero" id="top">
+    <div class="blob b1" data-parallax="-0.1" aria-hidden="true"></div>
+    <div class="blob b2" data-parallax="0.12" aria-hidden="true"></div>
+    <img class="fly" src="butterfly.png" alt="" aria-hidden="true" data-parallax="0.2">
+    <div class="wrap">
+      <span class="eyebrow" data-reveal>Legal</span>
+      <h1 class="display split">Privacy <em>Policy.</em></h1>
+      <p class="lead" data-reveal style="--d:.3s">Your trust matters. This policy explains, in plain language, what personal data this website collects, why, who helps process it, and how Texas residents — and every visitor — can access, correct, or delete it.</p>
+      <div class="legal-meta" data-reveal style="--d:.45s">
+        <span><i></i>Effective December 1, 2026</span>
+        <span><i style="background:var(--pink-deep)"></i>Last updated December 1, 2026</span>
+        <span><i style="background:var(--blue-deep)"></i>Texas Data Privacy &amp; Security Act</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <!-- At a glance -->
+    <div class="glance" data-stagger=".1">
+      <div data-reveal>
+        <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/></svg>
+        <b>Only what you share</b>
+        <p>Name, email, and anything you choose to add in the contact form.</p>
+      </div>
+      <div data-reveal>
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg>
+        <b>Never sold</b>
+        <p>No selling, no targeted advertising, no profiling.</p>
+      </div>
+      <div data-reveal>
+        <svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.4 8 9 4.6-.6 8-4.5 8-9V6Z"/></svg>
+        <b>No tracking cookies</b>
+        <p>No analytics, ad pixels, or cross-site tracking.</p>
+      </div>
+      <div data-reveal>
+        <svg viewBox="0 0 24 24"><path d="M4 12h12M12 6l6 6-6 6"/></svg>
+        <b>You’re in control</b>
+        <p>Access, correct, or delete your data any time — free.</p>
+      </div>
+    </div>
+
+    <div class="legal">
+      <aside class="toc" aria-label="On this page">
+        <strong>On this page</strong>
+        <ol id="toc"></ol>
+      </aside>
+
+      <article class="prose" id="policy">
+
+        <section id="who-we-are" data-reveal>
+          <h2>Who we are</h2>
+          <p>This website is operated by <strong data-cfg="name">Elizabeth Alexander</strong> (“I,” “me,” “we,” or “us”), who provides trauma-informed training, mentorship, and child advocacy. For purposes of the Texas Data Privacy and Security Act (Tex. Bus. &amp; Com. Code ch. 541, the “TDPSA”) and other applicable privacy laws, I am the <strong>controller</strong> of the personal data collected through this website.</p>
+          <p>Questions about this policy can be sent to <a href="#" data-cfg-mailto></a>.</p>
+        </section>
+
+        <section id="scope" data-reveal>
+          <h2>Scope of this policy</h2>
+          <p>This policy applies to personal data collected through this website, including the “Let’s stay in touch” contact form. It does not cover information shared with me in person, through social media platforms, or on third-party websites linked from this site; those are governed by their own privacy policies.</p>
+          <p>“Personal data” means any information that is linked or reasonably linkable to an identified or identifiable individual. It does not include de-identified or publicly available information.</p>
+        </section>
+
+        <section id="data-we-collect" data-reveal>
+          <h2>Personal data we collect</h2>
+          <h3>Information you provide</h3>
+          <p>When you submit the contact form, I collect:</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Category</th><th>Examples</th><th>Required?</th></tr></thead>
+              <tbody>
+                <tr><td>Identifiers &amp; contact details</td><td>Your name, email address, and phone number</td><td>Name and email required; phone optional</td></tr>
+                <tr><td>Context you choose to share</td><td>Where we met and any note you write</td><td>Optional</td></tr>
+                <tr><td>Consent record</td><td>Your confirmation of the consent checkbox and the date/time of submission</td><td>Required</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Information collected automatically</h3>
+          <p>Like nearly every website, the servers that deliver this site automatically receive limited technical information, such as your IP address, browser type, device type, the page requested, and the date and time of the request. This information is processed by my hosting and font providers to deliver the site securely and protect it from abuse. I do not use it to identify you or to build a profile about you.</p>
+          <h3>Cookies and similar technologies</h3>
+          <p>This site does <strong>not</strong> use advertising cookies, analytics, tracking pixels, or cross-site tracking. It stores a single, non-identifying setting in your browser’s session storage so the welcome animation is not replayed during the same visit. That setting never leaves your device and is erased when you close the tab.</p>
+          <h3>Sensitive data</h3>
+          <p>I do not request or intentionally collect <strong>sensitive data</strong> as defined by the TDPSA — for example, information revealing racial or ethnic origin, religious beliefs, mental or physical health diagnoses, sexuality, sexual orientation, citizenship or immigration status, genetic or biometric data, precise geolocation, or personal data of a known child. Please do not include sensitive data in the form’s note field. If you choose to share it anyway, it will be used only to respond to you and will be deleted on request.</p>
+        </section>
+
+        <section id="how-we-use" data-reveal>
+          <h2>How and why we use your data</h2>
+          <p>Personal data is processed only for purposes that are reasonably necessary and compatible with why you provided it:</p>
+          <ul>
+            <li>To respond to you, follow up after we’ve met, and stay in touch as you requested.</li>
+            <li>To keep a private record of the connections I’ve made and where we met.</li>
+            <li>To share information you’ve asked for about trainings, mentorship, events, or resources.</li>
+            <li>To keep this website secure, prevent spam and fraud, and fix technical problems.</li>
+            <li>To comply with legal obligations and respond to lawful requests.</li>
+          </ul>
+          <p>I collect only what is adequate, relevant, and reasonably necessary for these purposes (data minimization), and I will not process your personal data for a new, incompatible purpose without first obtaining your consent.</p>
+        </section>
+
+        <section id="sharing" data-reveal>
+          <h2>How we share your data</h2>
+          <p>I do not share your personal data with third parties for their own marketing or any other independent use. Personal data is disclosed only to the following categories of <strong>processors</strong> (service providers) who handle it on my behalf, under contractual terms that require them to keep it confidential and secure:</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Category of third party</th><th>Provider</th><th>Data shared &amp; purpose</th></tr></thead>
+              <tbody>
+                <tr><td>Cloud storage &amp; email</td><td>Google LLC (Google Sheets, Apps Script, Gmail)</td><td>Form submissions are stored in a private spreadsheet and sent to me as an email notification.</td></tr>
+                <tr><td>Website hosting &amp; security</td><td>Cloudflare, Inc.</td><td>Technical request data used to deliver the site and block malicious traffic.</td></tr>
+                <tr><td>Web fonts</td><td>Google LLC (Google Fonts)</td><td>Your IP address and browser details, used only to deliver typefaces.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin-top:16px">I may also disclose personal data if required by law, subpoena, or court order; to protect the rights, property, or safety of myself, you, or others; or to report suspected abuse or neglect of a child where required by law.</p>
+        </section>
+
+        <section id="no-sale" data-reveal>
+          <h2>No sale, targeted advertising, or profiling</h2>
+          <p class="notice">I do not sell personal data, including sensitive personal data, and I have not done so in the preceding 12 months.</p>
+          <p>I also do not process personal data for <strong>targeted advertising</strong>, and I do not engage in <strong>profiling</strong> in furtherance of decisions that produce legal or similarly significant effects concerning you.</p>
+        </section>
+
+        <section id="your-rights" data-reveal>
+          <h2>Your Texas privacy rights</h2>
+          <p>If you are a Texas resident, the TDPSA gives you the following rights. As a matter of practice, I extend these same rights to <strong>every visitor</strong>, wherever you live.</p>
+          <ul>
+            <li><strong>Right to know and access</strong> — confirm whether I am processing your personal data and access that data.</li>
+            <li><strong>Right to correct</strong> — correct inaccuracies in your personal data.</li>
+            <li><strong>Right to delete</strong> — delete personal data you provided or that I obtained about you.</li>
+            <li><strong>Right to portability</strong> — obtain a copy of your personal data in a portable and, where technically feasible, readily usable format.</li>
+            <li><strong>Right to opt out</strong> — opt out of the processing of your personal data for targeted advertising, sale, or profiling (none of which occur on this site).</li>
+            <li><strong>Right to non-discrimination</strong> — you will not be denied services, charged a different price, or receive a different quality of service for exercising your rights.</li>
+          </ul>
+        </section>
+
+        <section id="exercise-rights" data-reveal>
+          <h2>How to exercise your rights</h2>
+          <ol class="steps">
+            <li><strong>Send a request</strong> to <a href="#" data-cfg-mailto></a> with the subject line “Privacy Request.” Tell me which right(s) you want to exercise.</li>
+            <li><strong>Verification.</strong> To protect your data, I may ask you to confirm details (for example, by replying from the email address you submitted). I will only use this information to verify your request.</li>
+            <li><strong>Response.</strong> I will respond <strong>without undue delay and within 45 days</strong> of receiving your request. If reasonably necessary, I may extend this once by an additional 45 days, and I will let you know of the extension and the reason within the initial 45-day period.</li>
+          </ol>
+          <p style="margin-top:18px">Requests are free of charge up to twice in any 12-month period. You may designate an <strong>authorized agent</strong> to submit an opt-out request on your behalf; I may ask for proof of the agent’s authority. A parent or legal guardian may submit requests on behalf of a known child.</p>
+        </section>
+
+        <section id="appeals" data-reveal>
+          <h2>Appealing a decision</h2>
+          <p>If I decline to take action on your request, I will explain why. You may appeal that decision by replying to my response or by emailing <a href="#" data-cfg-mailto></a> with the subject line “Privacy Appeal” within a reasonable period after receiving the decision.</p>
+          <p>I will respond to your appeal in writing <strong>within 60 days</strong> of receiving it, including a written explanation of any action taken or not taken and the reasons for the decision.</p>
+          <div class="callout">
+            <p>If your appeal is denied, you may contact the <strong>Office of the Texas Attorney General</strong> to submit a complaint: online at <a href="https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint" target="_blank" rel="noopener">texasattorneygeneral.gov</a> or by phone at <a href="tel:18006210508">(800) 621-0508</a>.</p>
+          </div>
+        </section>
+
+        <section id="gpc" data-reveal>
+          <h2>Global Privacy Control &amp; Do Not Track</h2>
+          <p>Texas law requires recognition of authenticated universal opt-out mechanisms. This site honors <strong>Global Privacy Control (GPC)</strong> signals as a valid request to opt out of the sale of personal data and targeted advertising. Because this site does neither, no further action is needed — your choice is respected by default. The same applies to “Do Not Track” browser signals.</p>
+        </section>
+
+        <section id="children" data-reveal>
+          <h2>Children’s privacy</h2>
+          <p>This website is intended for adults and is not directed to children. I do not knowingly collect personal data from children under 13, consistent with the Children’s Online Privacy Protection Act (COPPA), and the contact form is not intended for use by anyone under 18. Please <strong>do not submit information about a child</strong> through this website. If I learn that personal data from or about a child has been submitted, I will delete it promptly. Parents or guardians with concerns may contact me at <a href="#" data-cfg-mailto></a>.</p>
+        </section>
+
+        <section id="retention" data-reveal>
+          <h2>Data retention</h2>
+          <p>I keep contact form submissions only as long as needed to maintain our professional relationship and for the purposes described above. Records are reviewed at least once a year, and information that is no longer needed is deleted. You can ask me to delete your information at any time, and I will do so unless I am legally required to keep it.</p>
+        </section>
+
+        <section id="security" data-reveal>
+          <h2>Data security &amp; breach notification</h2>
+          <p>I use reasonable administrative, technical, and physical safeguards appropriate to the nature of the data — including encrypted HTTPS connections, access-restricted accounts protected by strong authentication, and spam protection on the form. No method of transmission or storage is completely secure, but your information is protected with care.</p>
+          <p>In the unlikely event of a breach of system security involving your sensitive personal information, I will notify affected individuals as required by the Texas Identity Theft Enforcement and Protection Act (Tex. Bus. &amp; Com. Code ch. 521) — without unreasonable delay and no later than 60 days after determining a breach occurred — and will notify the Texas Attorney General when required by law.</p>
+        </section>
+
+        <section id="other-states" data-reveal>
+          <h2>Visitors outside Texas</h2>
+          <p>This website is hosted and data is stored in the United States. Residents of other states may have similar rights under their state’s privacy laws; you can exercise any of the rights described above using the same process, regardless of where you live.</p>
+        </section>
+
+        <section id="changes" data-reveal>
+          <h2>Changes to this policy</h2>
+          <p>I may update this policy from time to time. When I do, I will revise the “Last updated” date at the top of this page. If I make material changes to how personal data is used, I will provide notice on this site, and where required, ask for your consent before applying the changes to data already collected.</p>
+        </section>
+
+        <section id="contact" data-reveal>
+          <h2>Contact</h2>
+          <p>For any questions, requests, or appeals regarding your personal data or this policy:</p>
+          <div class="callout">
+            <p><strong data-cfg="name">Elizabeth Alexander</strong><br>Email: <a href="#" data-cfg-mailto></a></p>
+          </div>
+          <a class="btn back" href="index.html">Back to home <span class="arr">→</span></a>
+        </section>
+
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <img class="footer__butterfly" src="butterfly.png" alt="" aria-hidden="true">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <img class="footer__sig" src="signature.png" alt="Elizabeth Alexander" data-reveal="clip">
+        <p class="footer__tag" data-cfg="tagline" data-reveal></p>
+      </div>
+      <ul class="footer__nav" data-reveal>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#connect">Connect</a></li>
+        <li><a href="index.html#events">Events</a></li>
+        <li><a href="index.html#resources">Resources</a></li>
+        <li><a href="#" data-cfg-mailto>Email</a></li>
+        <li><a href="#top">Privacy Policy</a></li>
+      </ul>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year></span> <span data-cfg="name">Elizabeth Alexander</span>. All rights reserved.</span>
+      <span>This policy is provided for transparency and is not legal advice.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="content.js"></script>
+<script>
+/* Build the table of contents from the section headings + highlight the one in view */
+(function(){
+  const toc = document.getElementById('toc');
+  const secs = [...document.querySelectorAll('#policy section')];
+  secs.forEach(s => {
+    const li = document.createElement('li'), a = document.createElement('a');
+    a.href = '#' + s.id; a.textContent = s.querySelector('h2').textContent; li.appendChild(a); toc.appendChild(li);
+  });
+  const links = [...toc.querySelectorAll('a')];
+  if ('IntersectionObserver' in window){
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) links.forEach(a => a.classList.toggle('is-active', a.getAttribute('href') === '#' + e.target.id));
+    }), { rootMargin:'-30% 0px -60% 0px' });
+    secs.forEach(s => io.observe(s));
+  }
+})();
+</script>
+<script src="assets/site.js"></script>
+</body>
+</html>
